@@ -3,7 +3,7 @@
   
 
   <div align="center">
-<img width="604" height="448" alt="download" src="https://github.com/user-attachments/assets/bb3aa197-4732-4fa6-8274-894618378e49" />
+<img width="400" height="176" alt="MedalTVScreenRecording20261210201545045 (online-video-cutter com)" src="https://github.com/user-attachments/assets/15202ddc-7cdf-4fc1-87c3-4012f9d9fb98" />
 
 <table>
 <tr>
