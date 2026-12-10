@@ -29,7 +29,7 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <img width="99" height="85" alt="image-removebg-preview" src="https://github.com/user-attachments/assets/75c33c9d-6795-41cc-8401-0fb260026269" /><img width="75" height="85" alt="image-removebg-preview (2)" src="https://github.com/user-attachments/assets/5b7c8a88-b188-48dd-b564-a385187f9d05" />
 
 
- <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> thank u...
+ <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK U
 
  <td align="center">
 <img width="1862" height="2454" alt="CroppedSkidsFather" src="https://github.com/user-attachments/assets/fb4a874a-74a7-4dd4-a6d4-e759fc14c8da" />
@@ -57,6 +57,12 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <img width="342" height="39" alt="image" src="https://github.com/user-attachments/assets/76eea122-ed6d-4a7a-9537-3dfad373a983" />
 <img width="496" height="23" alt="image" src="https://github.com/user-attachments/assets/ddcb373f-831a-431b-aa61-bead8e15f746" />
   <img width="381" height="36" alt="image" src="https://github.com/user-attachments/assets/7c17b4be-2444-4e57-9825-e280d37798ea" />
+<img width="719" height="88" alt="image" src="https://github.com/user-attachments/assets/f5c04061-e600-4901-88e1-20a6c8d82e74" />
+<img width="419" height="30" alt="image" src="https://github.com/user-attachments/assets/ff077381-1b49-4e37-bcd2-cfc555af6175" />
+<img width="447" height="39" alt="image" src="https://github.com/user-attachments/assets/0a2299b7-eebc-4919-a7f6-b80847275b78" />
+<img width="351" height="33" alt="image" src="https://github.com/user-attachments/assets/0e2b077d-0355-434a-a2a0-d501c889f12a" />
+<img width="276" height="84" alt="image" src="https://github.com/user-attachments/assets/4b42f814-0f1a-44e6-bbe2-b7f0ea124c18" />
+<img width="728" height="55" alt="image" src="https://github.com/user-attachments/assets/72d7b21c-e9ad-4888-bbc4-fe39576646df" />
 
 <div align="center">
 ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
