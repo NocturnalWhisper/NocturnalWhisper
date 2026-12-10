@@ -29,8 +29,6 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <img width="99" height="85" alt="image-removebg-preview" src="https://github.com/user-attachments/assets/75c33c9d-6795-41cc-8401-0fb260026269" /><img width="75" height="85" alt="image-removebg-preview (2)" src="https://github.com/user-attachments/assets/5b7c8a88-b188-48dd-b564-a385187f9d05" />
 
 
- <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK U
-
  <td align="center">
 <img width="1862" height="2454" alt="CroppedSkidsFather" src="https://github.com/user-attachments/assets/fb4a874a-74a7-4dd4-a6d4-e759fc14c8da" />
 </td>
@@ -41,14 +39,19 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Redaction+50&duration=2500&pause=1000&color=AE0321&background=5D020200&width=240&lines=Where+all+my+envy%2C;All+my+resentment%2C;Shall+be+laid.....+bare!)](https://git.io/typing-svg)
-
 <div align="center">
 <img width="150" height="100" alt="stamp (1)" src="https://github.com/user-attachments/assets/035a13f6-608a-4fbb-836b-f4a56d1a9af5" /><img width="174" height="150" alt="overlay-image-removebg-preview" src="https://github.com/user-attachments/assets/d6c037e5-4be7-4160-b6f1-7d26dbe79a81" /><img width="150" height="100" alt="stamp (2)" src="https://github.com/user-attachments/assets/2e89936c-1a92-4eff-b8a0-dad61f5791b5" />
 
 
 <img width="820" height="123" alt="output-onlinegiftools (3)" src="https://github.com/user-attachments/assets/17cbfc9d-eeb1-47a6-b355-81360ffd1903" />
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fontdiner+Swanky&size=30&duration=2300&pause=1000&color=BB3838&background=5D020200&width=245&lines=NOMINATIONS)](https://git.io/typing-svg)
+
+☽──∘──⋆   ⃟⃟  ⋆──∘──☾ 
+
+ <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK U
+
+ ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
 
 <div align="center">
   <img width="423" height="30" alt="image" src="https://github.com/user-attachments/assets/b50cd0a7-9688-4c11-a696-84ee3b243d3c" /> 
@@ -71,7 +74,7 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <img width="622" height="43" alt="image" src="https://github.com/user-attachments/assets/2fcf09ab-ad9d-480a-93b2-48c5de43dc68" />
 <img width="741" height="36" alt="image" src="https://github.com/user-attachments/assets/fb7c3410-b770-48f5-9756-8adb3aa62384" />
 
-  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+☽──∘──⋆   ⃟⃟  ⋆──∘──☾ 
 
    <div align="center">
   <a href="https://github.com/sharpestvictory">@sharpestvictory</a> roy it's over boy im beating your ass uppppp voi 👇 👇 (it takes a moment to load)
