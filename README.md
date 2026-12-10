@@ -3,7 +3,7 @@
   
 
   <div align="center">
-<img width="704" height="548" alt="download" src="https://github.com/user-attachments/assets/bb3aa197-4732-4fa6-8274-894618378e49" />
+<img width="604" height="448" alt="download" src="https://github.com/user-attachments/assets/bb3aa197-4732-4fa6-8274-894618378e49" />
 
 <table>
 <tr>
@@ -45,7 +45,7 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 
 <img width="820" height="110" alt="output-onlinegiftools (3)" src="https://github.com/user-attachments/assets/17cbfc9d-eeb1-47a6-b355-81360ffd1903" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fontdiner+Swanky&size=30&duration=2300&pause=1000&color=BB3838&background=5D020200&width=245&lines=NOMINATIONS)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fontdiner+Swanky&size=30&duration=2300&pause=1000&color=882525&background=5D020200&width=245&lines=NOMINATIONS)](https://git.io/typing-svg)
 
 ☽──∘──⋆   ⃟⃟  ⋆──∘──☾ 
 
