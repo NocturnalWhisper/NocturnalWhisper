@@ -49,9 +49,11 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 
 ☽──∘──⋆   ⃟⃟  ⋆──∘──☾ 
 
- <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/Ponytowns-treats">@Ponytowns-treats<a/> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK U
+ <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> 2x <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/Ponytowns-treats">@Ponytowns-treats<a/> <a href="https://github.com/PonyTown-collective">@PonyTown-collectives<a/> 2x <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK U
 
  ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
+ 
+pics = accs in order || characters -> non-character related
 
 <div align="center">
   <img width="423" height="30" alt="image" src="https://github.com/user-attachments/assets/b50cd0a7-9688-4c11-a696-84ee3b243d3c" /> 
@@ -66,6 +68,8 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <img width="351" height="33" alt="image" src="https://github.com/user-attachments/assets/0e2b077d-0355-434a-a2a0-d501c889f12a" />
 <img width="276" height="84" alt="image" src="https://github.com/user-attachments/assets/4b42f814-0f1a-44e6-bbe2-b7f0ea124c18" />
 <img width="728" height="55" alt="image" src="https://github.com/user-attachments/assets/72d7b21c-e9ad-4888-bbc4-fe39576646df" />
+<img width="433" height="31" alt="image" src="https://github.com/user-attachments/assets/5bffe608-f041-43c1-81c8-def0d7d93c29" />
+
 
 <div align="center">
 ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
@@ -73,6 +77,8 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <img width="458" height="26" alt="image" src="https://github.com/user-attachments/assets/5a6dc46a-930e-471e-b3e0-877264cae346" />
 <img width="622" height="43" alt="image" src="https://github.com/user-attachments/assets/2fcf09ab-ad9d-480a-93b2-48c5de43dc68" />
 <img width="741" height="36" alt="image" src="https://github.com/user-attachments/assets/fb7c3410-b770-48f5-9756-8adb3aa62384" />
+<img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
+
 
 ☽──∘──⋆   ⃟⃟  ⋆──∘──☾ 
 
