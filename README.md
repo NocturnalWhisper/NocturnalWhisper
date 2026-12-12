@@ -53,7 +53,7 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 
  ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
  
-pics = accs in order || characters -> non-character related
+$${\color{#c81919}  pics\space =\space accs\space in\space order\space ||\space ݁characters\space =>\space non-characters}$$
 
 <div align="center">
   <img width="423" height="30" alt="image" src="https://github.com/user-attachments/assets/b50cd0a7-9688-4c11-a696-84ee3b243d3c" /> 
