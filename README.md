@@ -20,7 +20,7 @@ $${\color{#d44f5f}⊹ pt\space purposes\space only ❯❯}$$
 
 $${\color{#4488d1}  c+h\space allowed,\space w2i\space if\space afk\space .\space ݁₊\space ⊹\space .}$$
 
-$${\color{#4488d1}Crimson\space ,\space Marie\space \color{#d44f5f}or\space \color{#4488d1} Iris}$$
+$${\color{#4488d1}Crimson\space ,\space Iris\space \color{#d44f5f}or\space \color{#4488d1} C6}$$
 <p align="center">
   <a href="https://crimsonlite.straw.page">strawpage</a> + <a href=https://crimsonvania.atabook.org/>ata</a>
 
