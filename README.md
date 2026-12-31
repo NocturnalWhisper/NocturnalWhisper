@@ -41,6 +41,9 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
     <summary>my worst true-duo critteria</summary>
 true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
   
+   yes i took this from my alt but im generous enough to put the best duo in both of my accs
+
+  
 <div align="center">
 <img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
 
@@ -90,8 +93,6 @@ https://github.com/user-attachments/assets/f2f7e74b-d15f-4014-ac4a-4f734429358e
 https://github.com/user-attachments/assets/f3445be8-2e4d-4369-8dbf-bd43a159f6db
 
 https://github.com/user-attachments/assets/472b770e-4ae7-45c0-97a3-76a42c9293f3
-
- yes i took this from my alt but im generous enough to put the best duo in both of my accs
 
 
 
