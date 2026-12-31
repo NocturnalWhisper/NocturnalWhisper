@@ -37,6 +37,74 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 
 ![GitHub Views](https://komarev.com/ghpvc/?username=dualdependency&amp;color=910f0f&amp;style=flat&amp;label=SAINTS)
 
+<details>
+    <summary>my worst true-duo critteria</summary>
+true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
+  
+<div align="center">
+<img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
+
+<div align="center">
+<img width="291" height="67" alt="image" src="https://github.com/user-attachments/assets/5ce7ec3a-e136-4711-ab76-c13afd682a5a" />
+<div align="center">
+<img width="616" height="437" alt="image" src="https://github.com/user-attachments/assets/8e680606-8962-4075-87e5-4321f4cec0ee" />  
+<div align="center">
+<img width="281" height="185" alt="image" src="https://github.com/user-attachments/assets/c2d0439b-7dfb-47f6-a242-e90f314b52aa" />
+<div align="center">
+<img width="312" height="425" alt="image" src="https://github.com/user-attachments/assets/5c15dae4-6c64-47da-a90e-f23ab6058263" />
+  <div align="center">
+<img width="575" height="389" alt="image" src="https://github.com/user-attachments/assets/47eb5414-2560-4b21-ae3e-ba187206e75f" />
+  <div align="center">
+<img width="478" height="137" alt="image" src="https://github.com/user-attachments/assets/2b4d93a0-5389-482d-953e-a826d6f377ea" />
+   <div align="center">
+<img width="501" height="163" alt="image" src="https://github.com/user-attachments/assets/00194dbf-3535-4d6c-9b90-9149000fa819" />
+      <div align="center">
+<img width="390" height="446" alt="image" src="https://github.com/user-attachments/assets/63b50004-5a72-421e-a015-b0834f3ec848" />
+<div align="center">        
+<img width="553" height="397" alt="image" src="https://github.com/user-attachments/assets/b8323fb3-cb5d-4265-9ef9-3d1636b8c9f7" />
+  <div align="center">
+<img width="404" height="245" alt="image" src="https://github.com/user-attachments/assets/0e907e61-a5df-463d-9438-78dcf0d1baed" />
+    <div align="center">
+<img width="348" height="190" alt="image" src="https://github.com/user-attachments/assets/e568bfaf-2f8e-4906-a40f-6398877556bf" />
+      <div align="center">
+<img width="466" height="614" alt="image" src="https://github.com/user-attachments/assets/d6112046-938a-4171-83fc-6e9b2838b93a" />
+        <div align="center">
+<img width="398" height="612" alt="image" src="https://github.com/user-attachments/assets/aaaf18b5-de66-4c38-9210-33f5223e70c6" />
+           <div align="center">
+<img width="442" height="516" alt="image" src="https://github.com/user-attachments/assets/2917fb4e-a753-453d-b287-f3717770a82e" />
+
+
+https://github.com/user-attachments/assets/834040b2-6565-40f8-92bd-d4bd58f12fed
+
+https://github.com/user-attachments/assets/cf851177-9775-4ab1-9639-fbe0dd9acdf7
+
+https://github.com/user-attachments/assets/e8290877-1483-40ff-804a-7a907737ed93
+
+
+https://github.com/user-attachments/assets/e84f6a61-0c5c-4c07-9628-f6dfc903369c
+
+
+https://github.com/user-attachments/assets/f2f7e74b-d15f-4014-ac4a-4f734429358e
+
+
+https://github.com/user-attachments/assets/f3445be8-2e4d-4369-8dbf-bd43a159f6db
+
+https://github.com/user-attachments/assets/472b770e-4ae7-45c0-97a3-76a42c9293f3
+
+ yes i took this from my alt but im generous enough to put the best duo in both of my accs
+
+
+
+
+
+
+us everytime we afkrot
+
+<div align="center">
+<img width="406" height="400" alt="overlay-image (6)" src="https://github.com/user-attachments/assets/1f9daae3-e7ce-4773-a27b-8532f41d93c5" />
+<img width="474" height="377" alt="overlay-image (7)" src="https://github.com/user-attachments/assets/38ff7e4c-851f-495d-8182-eeb76f25834b" />
+</details>
+
 <div align="center">
   
 <div align="center">
