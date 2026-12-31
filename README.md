@@ -38,10 +38,9 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 ![GitHub Views](https://komarev.com/ghpvc/?username=dualdependency&amp;color=910f0f&amp;style=flat&amp;label=SAINTS)
 
 <details>
-    <summary>my worst true-duo critteria</summary>
-true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
+    <summary>best f*cking duo bullshit go</summary>
   
-   yes i took this from my alt but im generous enough to put the best duo in both of my accs
+   yes i took this from my alt but im generous enough to put it in both of my accs
 
   
 <div align="center">
