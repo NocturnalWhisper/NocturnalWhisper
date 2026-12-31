@@ -40,7 +40,7 @@ $${\color{#a92e2e}''You're\space awful..''}$$ $${\color{#4488d1}''I\space LOVE\s
 <details>
     <summary>best f*cking duo bullshit go</summary>
   
-   yes i took this from my alt but im generous enough to put it in both of my accs
+   yes i took this from my alt but i'm generous enough to put it in both of my accs <a href="https://github.com/sharpestvictory">@sharpestvictory</a> Boi
 
   
 <div align="center">
