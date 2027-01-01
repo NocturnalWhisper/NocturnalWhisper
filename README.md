@@ -78,7 +78,8 @@ $${\color{#c81919}  pics\space =\space accs\space in\space order\space ||\space 
 <img width="433" height="31" alt="image" src="https://github.com/user-attachments/assets/5bffe608-f041-43c1-81c8-def0d7d93c29" /> 
 <img width="683" height="43" alt="image" src="https://github.com/user-attachments/assets/c4678a33-4761-49e7-9ad5-ea9f768756ff" />
 <img width="458" height="26" alt="image" src="https://github.com/user-attachments/assets/5a6dc46a-930e-471e-b3e0-877264cae346" />
-<img width="577" height="46" alt="image" src="https://github.com/user-attachments/assets/bdea14ee-3e8e-42ed-9a28-ef6cf12a1d8a" />
+<img width="577" height="46" alt="image" src="https://github.com/user-attachments/assets/bdea14ee-3e8e-42ed-9a28-ef6cf12a1d8a" /> <img width="150" height="20" alt="blinkie-skid-s-dad-of-badgetown-nocturnalwhisper" src="https://github.com/user-attachments/assets/e3ba3438-8089-4c36-ae1a-83ea9b774e22" /> (So cute!)
+
 
 <div align="center">
 ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
