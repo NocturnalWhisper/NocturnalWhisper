@@ -55,7 +55,7 @@ umm actually i'm gonna keep it in <a href="https://github.com/ONE-WlNGEDANGEL">@
 
 ☽──∘──⋆   ⃟⃟  ⋆──∘──☾ 
 
- <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> 2x <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/Ponytowns-treats">@Ponytowns-treats<a/> <a href="https://github.com/PonyTown-collective">@PonyTown-collectives<a/> 2x <a href="https://github.com/bunny-town">@bunny-town</a> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK U
+ <a href="https://github.com/pt-everypony">@pt-everypony</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a> 2x <a href=https://github.com/Knox-Event>@Knox-Event</a> <a href=https://github.com/pts-r0ttingeyes>@pts-r0ttingeyes</a> <a href="https://github.com/THE-TEMPIST">@NO[LI]MINATIONS</a> <a href="https://github.com/Ponytowns-rewards">@Ponytowns-rewards</a> <a href="https://github.com/herebyguilty-pt">@herebyguilty-pt <a href="https://github.com/marvelous-pt">@marvelous-pt</a> <a href="https://github.com/juminotown">@juminotown</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a> <a href="https://github.com/pt-fandom">@pt-fandom</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/Ponytowns-treats">@Ponytowns-treats<a/> <a href="https://github.com/PonyTown-collective">@PonyTown-collectives<a/> 2x <a href="https://github.com/bunny-town">@bunny-town</a> <a href="https://github.com/PT-Badges">@PT-Badges<a/> <a href="https://github.com/music-town">@music-town</a> <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> !! THANK YOU
 
  ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
  
@@ -78,6 +78,7 @@ $${\color{#c81919}  pics\space =\space accs\space in\space order\space ||\space 
 <img width="433" height="31" alt="image" src="https://github.com/user-attachments/assets/5bffe608-f041-43c1-81c8-def0d7d93c29" /> 
 <img width="683" height="43" alt="image" src="https://github.com/user-attachments/assets/c4678a33-4761-49e7-9ad5-ea9f768756ff" />
 <img width="458" height="26" alt="image" src="https://github.com/user-attachments/assets/5a6dc46a-930e-471e-b3e0-877264cae346" />
+<img width="577" height="46" alt="image" src="https://github.com/user-attachments/assets/bdea14ee-3e8e-42ed-9a28-ef6cf12a1d8a" />
 
 <div align="center">
 ⊰═══════════⊱⊰═════════════════⊱⊰═══════════⊱
